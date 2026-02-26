@@ -1,0 +1,23 @@
+age=int(input('my age is'))
+a=int(input('value'))
+print(type(a))     
+b=float(input('value 2'))
+print(type(b))
+c=input('place')
+print(type(c))
+
+
+
+name=input('name')
+a=int(input('no:1'))
+b=int(input('no:2'))
+print(a+b)
+print(a)
+print(b)
+age=int(input('my age is'))
+a=int(input('value:1'))
+print(type(a))
+b=float(input('value:2'))
+print(type(b))
+c=input('place')
+print(type(c))      

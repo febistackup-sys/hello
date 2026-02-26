@@ -1,0 +1,6 @@
+a=int(input('value:1'))
+a=print(type(a))
+b=float(input('value:2'))
+b=print(type(b))
+c=input('place')
+print(type(c))
